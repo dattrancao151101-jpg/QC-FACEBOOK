@@ -1,0 +1,44 @@
+﻿KẾ HOẠCH QUẢNG CÁO FACEBOOK CHO SẢN PHẨM MỚI – 30 NGÀY,,,,,
+Chỉ sửa các ô màu vàng. Mọi số khác tự tính lại.,,,,,
+,,,,,
+1. THÔNG TIN NHẬP,,,,,
+Tên sản phẩm,TÊN SẢN PHẨM,Dùng để đặt tên chiến dịch,,,
+Ngân sách quảng cáo 30 ngày,"10,000,000",Đổi số này để đổi kế hoạch,,,
+Giá bán mỗi đơn,"310,000",Mặc định giá trung bình Motius,,,
+Giá vốn mỗi đơn,"90,000",,,,
+Phí vận hành (% giá bán),10%,,,,
+Phí vận chuyển mỗi đơn,"22,000",,,,
+Phí đóng gói mỗi đơn,"3,000",,,,
+Tỷ lệ hoàn hàng,5%,Điền số thật khi có,,,
+Tiền mất thêm mỗi đơn hoàn,"20,000","Giả định, sửa theo thực tế",,,
+Tỷ lệ chốt đơn từ tin nhắn,,"Giả định, sửa theo thực tế",,,
+Chi phí mỗi đơn mục tiêu,"100,000",,,,
+,,,,,
+2. NGƯỠNG TỰ TÍNH,,,,,
+Lãi trước quảng cáo mỗi đơn,"164,000",,,,
+Chi phí mỗi đơn hòa vốn,"154,800",Đã tính hàng hoàn,,,
+ROAS hòa vốn,2.00,,,,
+ROAS tại mục tiêu,3.10,,,,
+Trần chi phí mỗi tin nhắn (mục tiêu),0,,,,
+Trần chi phí mỗi tin nhắn (hòa vốn),0,,,,
+Kiểm tra mục tiêu,Mục tiêu hợp lệ,,,,
+,,,,,
+3. MỨC KẾ HOẠCH,,,,,
+Mức ngân sách,Nhỏ: kiểm chứng,,,,
+Số thứ tự mức,1,,,,
+Số nhóm creative thử,2,,,,
+Số tệp khách thử,2,,,,
+Kiểm tra ngân sách,Đủ tiền để thử,,,,
+4. PHÂN BỔ NGÂN SÁCH (đồng),,,,,
+Phân bổ tiền,Tuần 1 (ngày 1–7),Tuần 2 (ngày 8–14),Tuần 3 (ngày 15–21),Tuần 4 (ngày 22–30),Cả tháng
+Thử nội dung,"2,000,000",0,0,0,"2,000,000"
+Thử tệp khách,0,"2,000,000",0,0,"2,000,000"
+Tăng trưởng,0,0,"2,200,000","2,800,000","5,000,000"
+Bám đuổi,0,0,"300,000","700,000","1,000,000"
+Tổng,"2,000,000","2,000,000","2,500,000","3,500,000","10,000,000"
+Trung bình mỗi ngày,"285,714","285,714","357,143","388,889","333,333"
+5. KẾT QUẢ DỰ KIẾN,,,,,
+Kết quả dự kiến,Chi phí mỗi đơn,Số đơn đặt,Doanh thu giao thành công,Lãi sau quảng cáo,Tin nhắn mỗi ngày
+Tốt (đạt mục tiêu),"100,000",100,"29,450,000","5,480,000",#DIV/0!
+Hòa vốn,"154,800",65,"19,024,548",0,#DIV/0!
+Xấu (đắt hơn 25%),"193,500",52,"15,219,638","-2,000,000",#DIV/0!

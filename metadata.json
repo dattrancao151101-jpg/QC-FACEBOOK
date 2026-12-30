@@ -1,0 +1,6 @@
+{
+  "name": "Motius Ads Plan",
+  "description": "Công cụ lập kế hoạch và quy trình test quảng cáo Facebook 30 ngày cho sản phẩm mới theo ngân sách và biên lợi nhuận Motius.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
